@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>江月's Personal Blog</title>
+  <!-- SEO 元数据 -->
+  <meta name="description" content="江月's Personal Blog 的回忆板块。记录大学之前的少年岁月，关于青涩情愫与成长的故事。">
+  <!-- Remix Icon 字体库 -->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+  <!-- 核心样式表 -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- 头部与导航栏 -->
+  <header>
+    <div class="container nav-container">
+      <a href="index.html" class="logo" id="site-logo">
+        江月
+        <span>Personal Blog</span>
+      </a>
+      <button class="menu-toggle" id="mobile-menu-btn" aria-label="切换菜单">
+        <i class="ri-menu-line"></i>
+      </button>
+      <nav class="nav-menu" id="nav-links">
+        <a href="index.html" class="nav-link" id="nav-home">首页</a>
+        <a href="notes.html" class="nav-link" id="nav-notes">学思见闻</a>
+        <a href="memoirs.html" class="nav-link active" id="nav-memoirs">少年回忆</a>
+        <a href="about.html" class="nav-link" id="nav-about">关于我</a>
+        
+        <!-- 主题切换 -->
+        <div class="theme-controls">
+          <button class="theme-btn" data-set-theme="light" title="清新白" id="btn-theme-light"><i class="ri-sun-line"></i></button>
+          <button class="theme-btn" data-set-theme="warm" title="温暖纸张" id="btn-theme-warm"><i class="ri-book-open-line"></i></button>
+          <button class="theme-btn" data-set-theme="dark" title="静谧森夜" id="btn-theme-dark"><i class="ri-moon-line"></i></button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 页面标题区 -->
+  <div class="page-header">
+    <div class="container">
+      <h1 class="page-title">少年回忆</h1>
+      <p class="page-subtitle">“逝去的时间是一只沙漏，我在这里捧起那些散落的细沙。” 那些关于大学之前的、珍贵的回忆。</p>
+    </div>
+  </div>
+
+  <!-- 主体内容 -->
+  <div class="container">
+    <main class="list-container">
+      <div class="timeline">
+        
+        <!-- 时光轴节点 1 (第一篇回忆录入口) -->
+        <div class="timeline-item reveal" id="memoir-item-1">
+          <div class="timeline-dot"></div>
+          <div class="timeline-meta">
+            <span>青涩纪事</span> &bull; 
+            <time datetime="2026-06-14">2026年6月14日</time>
+          </div>
+          <h2 class="timeline-title"><a href="memoirs/first-memoir.html" id="link-memoir-1">风从旧教室吹过</a></h2>
+          <p class="timeline-summary">多年以后回望我的少年时代，总觉得那段岁月从不是一条笔直清晰的长路，更像是一堆被风揉乱、四处散落的纸页。从小学到高中，那段在老旧教室里萌发又消散的青涩情愫与笨拙故事，拼凑成了我关于成长的第一课。</p>
+          <a href="memoirs/first-memoir.html" class="timeline-link" id="btn-read-memoir-1">
+            阅读全文 <i class="ri-arrow-right-line"></i>
+          </a>
+        </div>
+
+      </div>
+    </main>
+  </div>
+
+  <!-- 页脚 -->
+  <footer>
+    <div class="container footer-content">
+      <div class="footer-logo">江月's Personal Blog</div>
+      <div class="social-links">
+        <a href="#" class="social-link" title="微信" id="social-wechat"><i class="ri-wechat-line"></i></a>
+        <a href="#" class="social-link" title="知乎" id="social-zhihu"><i class="ri-question-answer-line"></i></a>
+        <a href="#" class="social-link" title="GitHub" id="social-github"><i class="ri-github-line"></i></a>
+        <a href="#" class="social-link" title="邮箱" id="social-mail"><i class="ri-mail-line"></i></a>
+      </div>
+      <p class="copyright">&copy; 2026 江月's Personal Blog. Built with love and nostalgia.</p>
+    </div>
+  </footer>
+
+  <!-- 核心 JS 脚本 -->
+  <script src="js/main.js"></script>
+</body>
+</html>

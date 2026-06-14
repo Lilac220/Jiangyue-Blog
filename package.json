@@ -1,0 +1,15 @@
+{
+  "name": "personal-website",
+  "version": "1.0.0",
+  "description": "行歌的个人网站 - 时光与画布",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx http-server ./ -p 3000 -o"
+  },
+  "keywords": [
+    "memoir",
+    "personal-website"
+  ],
+  "author": "行歌",
+  "license": "MIT"
+}

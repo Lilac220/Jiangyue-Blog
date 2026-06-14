@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>江月's Personal Blog</title>
+  <!-- SEO 元数据 -->
+  <meta name="description" content="江月's Personal Blog 的学思见闻板块。记录日常思考、学习笔记及见闻。">
+  <!-- Remix Icon 字体库 -->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+  <!-- 核心样式表 -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- 头部与导航栏 -->
+  <header>
+    <div class="container nav-container">
+      <a href="index.html" class="logo" id="site-logo">
+        江月
+        <span>Personal Blog</span>
+      </a>
+      <button class="menu-toggle" id="mobile-menu-btn" aria-label="切换菜单">
+        <i class="ri-menu-line"></i>
+      </button>
+      <nav class="nav-menu" id="nav-links">
+        <a href="index.html" class="nav-link" id="nav-home">首页</a>
+        <a href="notes.html" class="nav-link active" id="nav-notes">学思见闻</a>
+        <a href="memoirs.html" class="nav-link" id="nav-memoirs">少年回忆</a>
+        <a href="about.html" class="nav-link" id="nav-about">关于我</a>
+        
+        <!-- 主题切换 -->
+        <div class="theme-controls">
+          <button class="theme-btn" data-set-theme="light" title="清新白" id="btn-theme-light"><i class="ri-sun-line"></i></button>
+          <button class="theme-btn" data-set-theme="warm" title="温暖纸张" id="btn-theme-warm"><i class="ri-book-open-line"></i></button>
+          <button class="theme-btn" data-set-theme="dark" title="静谧森夜" id="btn-theme-dark"><i class="ri-moon-line"></i></button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 页面标题区 -->
+  <div class="page-header">
+    <div class="container">
+      <h1 class="page-title">学思见闻</h1>
+      <p class="page-subtitle">“纸上得来终觉浅，绝知此事要躬行。” 记录日常的输入与输出，行走与思想。</p>
+    </div>
+  </div>
+
+  <!-- 主体内容 -->
+  <div class="container">
+    <!-- 分类过滤器 -->
+    <div class="filter-bar" id="tag-filter-bar">
+      <button class="filter-btn active" data-filter="all">全部</button>
+      <button class="filter-btn" data-filter="reading">读书感悟</button>
+      <button class="filter-btn" data-filter="study">学习笔记</button>
+      <button class="filter-btn" data-filter="field">社会见闻</button>
+      <button class="filter-btn" data-filter="thoughts">日常随想</button>
+    </div>
+
+    <!-- 列表容器 -->
+    <main class="list-container">
+      <div class="notes-grid" id="notes-list">
+        
+        <div class="empty-state" style="grid-column: 1 / -1; text-align: center; padding: 4rem 2rem; color: var(--text-secondary); border: 1px dashed var(--border-color); border-radius: 1rem; background-color: var(--card-bg);">
+          <i class="ri-edit-line" style="font-size: 2.5rem; color: var(--accent-color); display: block; margin-bottom: 1rem;"></i>
+          <p style="font-family: var(--font-serif); font-size: 1.1rem;">暂无见闻随笔，期待你的落笔。</p>
+        </div>
+        
+      </div>
+    </main>
+  </div>
+
+  <!-- 页脚 -->
+  <footer>
+    <div class="container footer-content">
+      <div class="footer-logo">江月's Personal Blog</div>
+      <div class="social-links">
+        <a href="#" class="social-link" title="微信" id="social-wechat"><i class="ri-wechat-line"></i></a>
+        <a href="#" class="social-link" title="知乎" id="social-zhihu"><i class="ri-question-answer-line"></i></a>
+        <a href="#" class="social-link" title="GitHub" id="social-github"><i class="ri-github-line"></i></a>
+        <a href="#" class="social-link" title="邮箱" id="social-mail"><i class="ri-mail-line"></i></a>
+      </div>
+      <p class="copyright">&copy; 2026 江月's Personal Blog. Built with love and nostalgia.</p>
+    </div>
+  </footer>
+
+  <!-- 核心 JS 脚本 -->
+  <script src="js/main.js"></script>
+  <!-- 页面专属交互逻辑：分类过滤 -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const filterBtns = document.querySelectorAll('.filter-btn');
+      const noteItems = document.querySelectorAll('.note-item');
+
+      filterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          // 清除之前的激活状态
+          filterBtns.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+
+          const category = btn.getAttribute('data-filter');
+
+          noteItems.forEach(item => {
+            const itemCat = item.getAttribute('data-category');
+            if (category === 'all' || itemCat === category) {
+              item.style.display = 'flex';
+              // 触发一次淡入动画效果
+              item.style.opacity = '1';
+              item.style.transform = 'translateY(0)';
+            } else {
+              item.style.display = 'none';
+            }
+          });
+        });
+      });
+    });
+  </script>
+</body>
+</html>

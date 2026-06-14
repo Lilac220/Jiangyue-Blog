@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>江月's Personal Blog</title>
+  <!-- SEO 元数据 -->
+  <meta name="description" content="江月的少年回忆录第一章：风从旧教室吹过。记录了小学、初中、高中的教室记忆，关于青涩情愫、社交笨拙以及成长的释怀。">
+  <!-- Remix Icon 字体库 -->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+  <!-- 核心样式表（使用相对路径退回上一级） -->
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    /* 专属于文章详情页的微调，以适应目录结构 */
+    header {
+      border-bottom: 1px solid var(--border-color);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 阅读进度条 -->
+  <div class="progress-container">
+    <div class="progress-bar" id="reading-progress"></div>
+  </div>
+
+  <!-- 头部与导航栏 (路径调整为上一级) -->
+  <header>
+    <div class="container nav-container">
+      <a href="../index.html" class="logo" id="site-logo">
+        江月
+        <span>Personal Blog</span>
+      </a>
+      <button class="menu-toggle" id="mobile-menu-btn" aria-label="切换菜单">
+        <i class="ri-menu-line"></i>
+      </button>
+      <nav class="nav-menu" id="nav-links">
+        <a href="../index.html" class="nav-link" id="nav-home">首页</a>
+        <a href="../notes.html" class="nav-link" id="nav-notes">学思见闻</a>
+        <a href="../memoirs.html" class="nav-link active" id="nav-memoirs">少年回忆</a>
+        <a href="../about.html" class="nav-link" id="nav-about">关于我</a>
+        
+        <!-- 主题切换 -->
+        <div class="theme-controls">
+          <button class="theme-btn" data-set-theme="light" title="清新白" id="btn-theme-light"><i class="ri-sun-line"></i></button>
+          <button class="theme-btn" data-set-theme="warm" title="温暖纸张" id="btn-theme-warm"><i class="ri-book-open-line"></i></button>
+          <button class="theme-btn" data-set-theme="dark" title="静谧森夜" id="btn-theme-dark"><i class="ri-moon-line"></i></button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 侧边沉浸式阅读控制面板 -->
+  <div class="reading-panel" id="reading-toolbox">
+    <button class="panel-btn" data-action="font-inc" title="放大字体" id="btn-font-inc">
+      <i class="ri-font-size-2"></i><i class="ri-add-line" style="font-size: 0.6rem; margin-left: -2px;"></i>
+    </button>
+    <button class="panel-btn" data-action="font-dec" title="缩小字体" id="btn-font-dec">
+      <i class="ri-font-size-2"></i><i class="ri-subtract-line" style="font-size: 0.6rem; margin-left: -2px;"></i>
+    </button>
+    <hr style="border: none; border-top: 1px solid var(--border-color); margin: 0.25rem 0;">
+    <button class="panel-btn" data-action="theme-light" title="白色背景" id="btn-read-light"><i class="ri-sun-line"></i></button>
+    <button class="panel-btn" data-action="theme-warm" title="暖沙背景" id="btn-read-warm"><i class="ri-book-open-line"></i></button>
+    <button class="panel-btn" data-action="theme-dark" title="深色背景" id="btn-read-dark"><i class="ri-moon-line"></i></button>
+  </div>
+
+  <!-- 回忆录正文容器 -->
+  <main class="container">
+    <article class="memoir-article">
+      <!-- 文章头部信息 -->
+      <header class="article-header">
+        <span class="article-category">少年回忆录 &bull; 第一篇</span>
+        <h1 class="article-title" id="memoir-title">风从旧教室吹过</h1>
+        <div class="article-meta">
+          <span><i class="ri-calendar-line"></i> 2026年6月14日</span>
+          <span><i class="ri-chat-voice-line"></i> 江月</span>
+          <span><i class="ri-article-line"></i> 约 2200 字</span>
+        </div>
+      </header>
+
+      <!-- 文章封面大图 -->
+      <div class="article-img">
+        <img src="../images/school_classroom.png" alt="老旧的教室" style="width: 100%; height: auto; display: block; object-fit: cover;">
+        <figcaption>风依旧从老旧的教室窗外吹过，掠过那些被我亲手封存的过往。</figcaption>
+      </div>
+
+      <!-- 文章正文（衬线体排版） -->
+      <div class="article-content" id="article-body">
+        
+        <h3>第一章 纸页纷乱的年少开端</h3>
+        
+        <p>多年以后回望我的少年时代，总觉得那段岁月从不是一条笔直清晰的长路，更像是一堆被风揉乱、四处散落的纸页。小学、初中、高中，几间朝夕相处的教室，几条喧闹的走廊，一方方刻着青涩痕迹的课桌，还有许多留在记忆里的人——有人被我悄悄放在心上，也有人被我无意亏欠。这段时光算不上全然明亮，也并非始终温柔，里面裹着孩童的稚气与年少的莽撞，藏着懵懂心动与不知分寸的冒犯，既有想要主动靠近他人的热忱，也有不懂人际边界的笨拙。</p>
+        
+        <blockquote>
+          <p>年少时，身体里懵懂的情愫，往往比心智成熟得更早。</p>
+        </blockquote>
+
+        <p>这份悄然萌发的悸动从没有浪漫的模样，也谈不上体面。它像一团无名的火苗，猝不及防地落在尚且懵懂、毫无准备的少年身上。早在小学阶段，我就察觉到心底这份隐秘的情绪，满心困惑又忍不住好奇，全然不懂这份感觉究竟是什么，更不知道该如何安放。它就像盛夏骤然变得闷热的空气，沉沉压在心头，让我渐渐对陌生的自己手足无措。</p>
+
+        <p>六年级班里有一位女生，当时总有男生处处为难她。如今想来，倘若那时我懂得善意与共情，本该试着理解她、善待她，至少不再增添新的烦恼。可年少的我心思混沌，只是凭着莫名的心思不断靠近她，课堂上传纸条，平日里刻意搭话，言语间还带着幼稚又别扭的姿态。这算不上保护，只是混杂着好奇、懵懂的占有欲、模仿心理，以及想要证明自己的冲动。后来有同学打趣问我是不是喜欢她，我迟迟答不上来，彼时的我，根本不懂“喜欢”二字的分量。我被这个人吸引，也被这份微妙的关系牵动，旁人的调克兰更让我陷入难堪。到最后，我和她的关系始终没能缓和，这段小插曲如同一张被揉皱的纸条，夹在小学最后的时光里。往后再也没人提起，可它却一直停留在我的心底，未曾真正散去。</p>
+
+        <hr>
+
+        <h3>第二章 教室里的慌乱与靠近</h3>
+        
+        <p>步入初中，心底的纷乱变得愈发明显。初中的教室永远热热闹闹，漫天粉笔灰、堆积的作业本、来回奔走的课代表、墙上的座位表，还有此起彼伏的起哄声，拼凑出一方独属于少年的小天地。那段日子里，我开始格外留意身边的异性，不自觉关注她们的神态、笑容、侧影与座位位置。心底满是懵懂的好奇与躁动，却缺少思考与分寸，很多念头还没来得及理清，就化作脱口而出的蠢话，酿成一桩桩尴尬的小事。</p>
+
+        <p>班里有一位女生，成绩优异、长相出众，本就是众人目光的焦点。后来有男生当众向她表白，事情很快传遍全班，起哄声接连不断。表白的男生窘迫难堪，她也被迫置身于流言蜚语之中。年少的我们从不会多想，被众人围观议论从不是什么值得骄傲的事，多数时候只是无处躲藏的窘迫。我和她同为化学课代表，一次一起搬运作业时，我随口问出一句话，如今回想只觉荒唐又失礼。那句话毫无分寸，暴露了我当时狭隘浅薄的想法，不过是青春期不受控制的冲动，脱口而出便成了过错。自那以后，班里渐渐传出我喜欢她的流言，我也随之陷入深深的焦虑。这份不安不只是被误会的别扭，我更害怕心底那些连自己都无法读懂的心思被旁人看穿，害怕隐秘的情绪被赤裸抹在全班人面前。青春期大抵都是如此：一边渴望被人留意，一边又惧怕被众人围观；满心想要靠近别人，却总用最笨拙的方式，将对方越推越远。</p>
+
+        <p>在一片混乱之中，我向坐在身旁的女生表了白。平日里我们总有说不完的话，她笑起来的模样格外动人，那份美好不同于众人追捧的耀眼，真切又温暖，如同课间透过窗户洒落的阳光。无数细碎平凡的相处瞬间，让她在我的记忆里留下了温柔的底色。出乎我的意料，她也对我心存好感，我们就这样拥有了一段专属于初中生的相伴时光。没有成年人相处的成熟稳重，也没有郑重的承诺，却带着那个年纪独有的认真与天真。和她相处的日子，我内心格外安稳，也是她让我明白，我的心意也能得到回应，不必一直被流言裹挟着手足无措。</p>
+
+        <p>如今回望，那段关系里藏着我太多的不成熟。我把脑海里不切实际的想象强加在她身上，也曾提出许多莫名的要求。她一次次选择迁就，我便理当然地将这份包容视作亲密。长大之后才慢慢懂得，一个人愿意向你靠近，不代表你可以肆意放任自己的想法，让对方承受无端的负担，再纯粹的喜欢，一旦失去边界，终究会变成一种伤害。那段相处确实有过许多明媚美好的时刻，可教室从来不是只属于两个人的小世界，暧昧催生流言，异样的目光接踵而至，男生女生之间也会因为一点风吹草动划分出不同圈子。昔日的流言渐渐发酵，议论与针对越来越多，她也被无端卷入纷争。那时的我年纪尚小，没有能力处理这些错综复杂的矛盾，更没有勇气站出来保护她，只能立在风波中央，满心慌张，夹杂着一丝侥幸，还有挥之不去的愧疚。</p>
+
+        <hr>
+
+        <h3>第三章 渐行渐远的旧人与回忆</h3>
+        
+        <p>本以为升入高中，心智会跟着慢慢成熟，可相似的窘迫，还是换了一种模样再度上演。高一的时候，我对一位女生产生了好感，私下和宿舍好友提起这份心思，只当是男生之间无伤大雅的玩笑，以为这份小秘密会一直留在宿舍里。可我低估了少年人爱起哄的性子，也低估了流言传播的速度，一次打闹间玩笑失了分寸，室友竟跑到走廊里大声嚷嚷，整栋男生宿舍很快都知晓了这件事，我只觉得无地自容。于我而言这只是难堪的闹剧，可对于那位本就和我不算熟识的女生，却是平白无故的打扰与压力，被卷入男生之间的笑闹调侃，本身就是一件极不公平的事。</p>
+
+        <p>后来我特意写了道歉信，可那时的我依旧愚钝，一边为自己的冒失致歉，一边又直白地袒露心意。我天真地以为，真诚的歉意能够抵消所有冒犯，却忽略了彼时的她，最需要的从来不是我的心意，而是不被打扰的安静与恰到好处的距离。我也曾买过东西想要弥补，她始终没有收下。当时的我只觉得颜面尽失，后来才慢慢读懂，这是她守住的边界，她没有义务为我的过错回应温柔，更不必为我的愧疚寻找台阶。自那以后，我始终没有勇气坦然地正视她，我们之间的交集越来越少，慢慢归于平淡。后来在羽毛球场上我们也曾交手对打，她性情温和，从未因为过往心生怨怼，也正因如此，我心底的惭愧愈发浓烈——她早已放下过往，而我却曾让她承受了诸多不该有的尴尬。</p>
+
+        <p>高二重新分班，我们去往了不同的班级，日常的学习与生活悄然遮盖了这段往事，仿佛一切从未发生。但有些经历不会因为无人提及就彻底消散，它只是沉进记忆深处，时隔多年再想起，依旧会让人暗自低头。这一年里，我也对班里几位女生产生过短暂的好感，可日渐逼近的高考，让生活被课本、试卷、排名和未来规划填得满满当当。我开始学着克制心底翻涌的情绪，这并非是心智突然变得通透，一方面是升学的压力让人无暇他顾，另一方面，过往一次次尴尬又愧疚的经历，也让我渐渐明白：不是每一份心动都要宣之于口，不是每一丝好感都要演变成众人的谈资，更不该让被自己留意的人，无端卷入我的情绪风波里。</p>
+
+        <p>高二那年，我和初中坐在我身旁的女生再度相见。我们依旧像老友一般相处，彼此互赠了礼物，我试着想要重拾往日的亲近，却被她温和而坚定地拒绝了。她的态度并不刻薄，只是分得清清楚楚。那一刻我才懂得，初中那段纯粹的相伴，只属于那段年少时光。人总要往前走，她有权利温柔地放下过去，也有权利不再回应我对旧日情谊的执念。高考来临，一场考试将我们送往不同的人生轨迹，我考入一所985院校，她去了一所普通本科院校。截然不同的前路，让我彻底认清，我们早已活在两个截然不同的故事里。进入大学后，我坦然接纳了年少时那段关系的不成熟，决心只以普通朋友的身份和她相处。</p>
+
+        <p>可记忆与心底残存的执念，往往不受理智控制。很长一段时间里，少年时代遇见的那些女孩，总会一次次闯入我的思绪：小学时相处别扭的她，初中被流言包围的她，曾陪我走过一段时光的同桌，高一被我无意伤害的她，还有那些仅仅短暂留意过的人。她们像一卷卷杂乱的旧影像，在脑海里反复播放，我总是忍不住回望过去，一遍遍拾起这些片段。后来我终于醒悟，这从来不是长久的喜欢与爱意，更多的是青春期懵懂的情愫、难堪的羞耻交织后，留下的难以摆脱的惯性。我从未真正把她们当作独立鲜活的人，只是将她们定格在年少的模样里，困在那段旧时光里，让她们成为安抚我情绪的符号。想明白这一点，我满心羞愧。</p>
+
+        <p>思虑再三，我删掉了手机里相关的照片，也删除了原本打算继续维系联络的联系方式。这个决定做得并不轻松，被清空的不只是和这些女孩相关的影像，还有昔日同窗、并肩打闹的好友，以及无数珍贵的青春片段。运动会的合影、课间随手拍下的画面、球场上嬉笑的身影，这些照片本是青春最好的见证，可彼时的我没有能力区分界限，只能用这样粗暴的方式，切断所有沉溺过往的可能。我心里满是遗憾，遗憾那些再也找不回的画面，遗憾无法再看见年少时伙伴的模样，遗憾许多鲜活的瞬间从此失去了影像的佐证。从前总以为照片能留住一切，等到彻底失去才发现，很多画面，终究会在岁月里慢慢模糊。但我并不后悔这个选择，倘若这些影像一直留存，我便会一次次重回旧日的漩涡，在怀念、沉溺与愧疚里反复挣扎。删除算不上什么潇洒的选择，只是及时止损；也不是战胜了心魔，只是坦然承认，彼时的我，依旧不够强大。</p>
+
+        <p>从那之后，我开始试着戒掉所有让自己逃避现实、沉溺过往的习惯。于我而言，这早已不止是简单的自我约束，而是一场对内心的整理。我学着把记忆里的符号，还原成一个个真实的人；把懵懂的好感，留在恰当的分寸之内；把心底的歉意，化作默默的自省，而非借着道歉再度靠近；把青涩的青春，归还给那段回不去的岁月，不再将自己和他人，一同困在老旧的教室里。</p>
+
+        <p>我从不愿将整个少年时代全盘否定，视作一场过错。年少的我有过真诚，也有过莽撞；曾真心待人，也无意伤害他人；渴望靠近温暖，却总用错方式；惧怕流言缠身，却也在不经意间，让旁人承受非议。成长从不是洗白过往，也不是苛责曾经的自己，只是当我直面回忆时，能够坦然承认：那时的我内心混乱，也确实亏欠过一些人。</p>
+
+        <blockquote>
+          <p>没有尊重的心动，终究是打扰；失去边界的喜欢，只会变成负担；不愿放手的怀念，不过是把旁人困在自己的旧梦里。</p>
+        </blockquote>
+
+        <p>我不知道那些曾经出现在我青春里的女孩，是否还记得多年前那个莽撞的少年。或许印象早已模糊，或许只当是青春里一桩无伤大雅的趣事。无论如何，她们都早已奔赴属于自己的生活，拥有了全新的人生，不该再被我的回忆牵绊，更不必承担我过往留下的情绪重量。我写下这些文字，不是为了粉饰曾经的自己，也不是想要惊扰旧人，只是想给那段纷乱的少年时光，画上一个句点。</p>
+
+        <p>风依旧从老旧的教室窗外吹过，掠过泛黄的纸条，掠过斑驳的课桌，掠过喧闹的走廊，也掠过那些被我亲手封存的过往。我曾妄想留住一阵路过的风，到最后才明白，风本就来去自由，从无法被人收藏。而那些风吹过之后留下的感悟，便静静留在心底，陪着我一步步往前走。</p>
+
+      </div>
+
+      <!-- 文章底部导航 -->
+      <footer class="article-footer">
+        <div class="footer-nav-link">
+          <span>上一篇</span>
+          <a href="#" style="color: var(--text-secondary); pointer-events: none;">已经是第一篇了</a>
+        </div>
+        <div class="footer-nav-link" style="text-align: right;">
+          <span>返回目录</span>
+          <a href="../memoirs.html">少年回忆</a>
+        </div>
+      </footer>
+    </article>
+  </main>
+
+  <!-- 页脚 -->
+  <footer>
+    <div class="container footer-content">
+      <div class="footer-logo">江月's Personal Blog</div>
+      <div class="social-links">
+        <a href="#" class="social-link" title="微信"><i class="ri-wechat-line"></i></a>
+        <a href="#" class="social-link" title="知乎"><i class="ri-question-answer-line"></i></a>
+        <a href="#" class="social-link" title="GitHub"><i class="ri-github-line"></i></a>
+        <a href="#" class="social-link" title="邮箱"><i class="ri-mail-line"></i></a>
+      </div>
+      <p class="copyright">&copy; 2026 江月's Personal Blog. Built with love and nostalgia.</p>
+    </div>
+  </footer>
+
+  <!-- 核心 JS 脚本 -->
+  <script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>江月's Personal Blog</title>
+  <!-- SEO 元数据 -->
+  <meta name="description" content="江月's Personal Blog 的作者个人主页。江月，一名上海交通大学 ECE 专业的在读大学生。在这里展示他的求学态度、双面生活和成长轨迹。">
+  <!-- Remix Icon 字体库 -->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+  <!-- 核心样式表 -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- 头部与导航栏 -->
+  <header>
+    <div class="container nav-container">
+      <a href="index.html" class="logo" id="site-logo">
+        江月
+        <span>Personal Blog</span>
+      </a>
+      <button class="menu-toggle" id="mobile-menu-btn" aria-label="切换菜单">
+        <i class="ri-menu-line"></i>
+      </button>
+      <nav class="nav-menu" id="nav-links">
+        <a href="index.html" class="nav-link" id="nav-home">首页</a>
+        <a href="notes.html" class="nav-link" id="nav-notes">学思见闻</a>
+        <a href="memoirs.html" class="nav-link" id="nav-memoirs">少年回忆</a>
+        <a href="about.html" class="nav-link active" id="nav-about">关于我</a>
+        
+        <!-- 主题切换 -->
+        <div class="theme-controls">
+          <button class="theme-btn" data-set-theme="light" title="清新白" id="btn-theme-light"><i class="ri-sun-line"></i></button>
+          <button class="theme-btn" data-set-theme="warm" title="温暖纸张" id="btn-theme-warm"><i class="ri-book-open-line"></i></button>
+          <button class="theme-btn" data-set-theme="dark" title="静谧森夜" id="btn-theme-dark"><i class="ri-moon-line"></i></button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 关于我主体 -->
+  <main class="container about-section">
+    <div class="about-intro-grid">
+      
+      <!-- 个人卡片 (Sticky) -->
+      <aside class="about-profile">
+        <div class="profile-card" id="my-profile-card">
+          <div class="profile-img-wrap">
+            <img src="images/avatar.jpg" alt="江月" style="width: 100%; height: 100%; object-fit: cover;">
+          </div>
+          <h2 class="profile-name">江月</h2>
+          <p class="profile-title">上海交大 ECE 在读 / 业余文字记录者</p>
+          <div class="profile-details">
+            <div class="detail-item">
+              <span class="detail-label">学校专业</span>
+              <span class="detail-val">上海交通大学 &bull; ECE专业</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">祖籍</span>
+              <span class="detail-val">山东</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">出生地</span>
+              <span class="detail-val">江苏无锡</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">兴趣爱好</span>
+              <span class="detail-val">听音乐、二次元、玩音游、了解历史</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">MBTI</span>
+              <span class="detail-val">ISTJ / ISFJ 双子体</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">信奉格言</span>
+              <span class="detail-val">"Per aspera ad astra"</span>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- 个人自白与成长轨 -->
+      <div class="about-details-wrap">
+        
+        <!-- 个人简介区 -->
+        <section class="about-block reveal" id="about-intro">
+          <h2>你好，江月</h2>
+          <p>我是一个在日常里探索知行合一的普通人。在交大的求学岁月中，我沉浸于电子与计算机工程（ECE）的物理、电路与公式之中，在微小的半导体器件与芯片底层世界中求索逻辑的具象化；但在专业之外，我依然是一个对过去念念不忘、爱写旧故事的少年。</p>
+          <p>这个网站是我的个人博客与思维的展厅，用来记录我对周遭世界的求知思考与学习笔记，同时也用来安放那些尘封但尚未远去的少年记忆。</p>
+        </section>
+
+        <!-- 双面人生 -->
+        <section class="about-block reveal" id="about-personality">
+          <h2>双面人生</h2>
+          <div class="dual-personality">
+            <div class="personality-card">
+              <h3><i class="ri-lightbulb-line"></i> 理性的求知见闻</h3>
+              <p>热衷于学习笔记、科学探索与日常思考。从微观的半导体物理到宏观的系统运行，喜欢用理性的视角在复杂的物理与现实世界中寻找秩序的脉络。这是我向外探索世界的眼睛。</p>
+            </div>
+            <div class="personality-card">
+              <h3><i class="ri-heart-line"></i> 感性的少年怀旧</h3>
+              <p>对大学之前的回忆抱有执念。写下那些关于老校舍、懵懂心事、青涩亏欠与告别愧疚的文字。这是我向内整理自我的防空洞。</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- 时光线 -->
+        <section class="about-block reveal" id="about-growth">
+          <h2>成长轨迹</h2>
+          <div class="growth-timeline">
+            <div class="growth-item">
+              <div class="growth-year">2025</div>
+              <div class="growth-content">
+                <h4>进入大学时代</h4>
+                <p>就读于上海交通大学浦江国际学院电子与计算机工程（ECE）专业，立志探索半导体器件方向。在物理与逻辑的底层交汇处求索，同时也用文字作为打量世界与整理自我的锚点。</p>
+              </div>
+            </div>
+            <div class="growth-item">
+              <div class="growth-year">2022</div>
+              <div class="growth-content">
+                <h4>高中时代</h4>
+                <p>经历了高二重新分班的转折，在备战高考的课本与试卷中学会了克制与沉淀。在懵懂的青涩尝试中，开始懂得情感的边界与自省的力量。</p>
+              </div>
+            </div>
+            <div class="growth-item">
+              <div class="growth-year">2019</div>
+              <div class="growth-content">
+                <h4>初中时代</h4>
+                <p>身处喧闹的教室与堆叠的作业本中，经历了青春期最初的悸动。在这段单纯的相伴与人际流言的慌乱里，跌跌撞撞地完成了少年心智的初启。</p>
+              </div>
+            </div>
+            <div class="growth-item">
+              <div class="growth-year">2013</div>
+              <div class="growth-content">
+                <h4>小学时代</h4>
+                <p>童年与小学的漫长夏日。在六年级最后的毕业时光里，第一次察觉到心底那份隐秘、困惑而又不知该如何安放的年少情愫。</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- 页脚 -->
+  <footer>
+    <div class="container footer-content">
+      <div class="footer-logo">江月's Personal Blog</div>
+      <div class="social-links">
+        <a href="#" class="social-link" title="微信" id="social-wechat"><i class="ri-wechat-line"></i></a>
+        <a href="#" class="social-link" title="知乎" id="social-zhihu"><i class="ri-question-answer-line"></i></a>
+        <a href="#" class="social-link" title="GitHub" id="social-github"><i class="ri-github-line"></i></a>
+        <a href="#" class="social-link" title="邮箱" id="social-mail"><i class="ri-mail-line"></i></a>
+      </div>
+      <p class="copyright">&copy; 2026 江月's Personal Blog. Built with love and nostalgia.</p>
+    </div>
+  </footer>
+
+  <!-- 核心 JS 脚本 -->
+  <script src="js/main.js"></script>
+</body>
+</html>

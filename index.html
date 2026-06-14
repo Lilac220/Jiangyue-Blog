@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>江月's Personal Blog</title>
+  <!-- SEO 元数据 -->
+  <meta name="description" content="江月's Personal Blog。这里记录了一个交大 ECE 大学生的求学经历、学习笔记与生活见闻，以及关于少年时代的深情回忆。">
+  <meta name="keywords" content="个人网站, 学习笔记, 读书感悟, 少年回忆录, 大学生个人主页">
+  <!-- Remix Icon 字体库 -->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+  <!-- 核心样式表 -->
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 4rem;
+      align-items: center;
+      width: 100%;
+    }
+    .hero-image-wrap {
+      border-radius: 1.5rem;
+      overflow: hidden;
+      box-shadow: 0 15px 40px var(--shadow-color);
+      border: 1px solid var(--border-color);
+      transition: var(--transition-smooth);
+    }
+    .hero-image-wrap:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 20px 50px rgba(75, 106, 84, 0.12);
+      border-color: var(--primary-color);
+    }
+    @media (max-width: 768px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+        text-align: center;
+      }
+      .hero-content {
+        order: 2;
+      }
+      .hero-image-wrap {
+        order: 1;
+        max-width: 280px;
+        margin: 0 auto;
+      }
+      .hero-actions {
+        justify-content: center;
+        flex-direction: column;
+        gap: 0.75rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 头部与导航栏 -->
+  <header>
+    <div class="container nav-container">
+      <a href="index.html" class="logo" id="site-logo">
+        江月
+        <span>Personal Blog</span>
+      </a>
+      <button class="menu-toggle" id="mobile-menu-btn" aria-label="切换菜单">
+        <i class="ri-menu-line"></i>
+      </button>
+      <nav class="nav-menu" id="nav-links">
+        <a href="index.html" class="nav-link active" id="nav-home">首页</a>
+        <a href="notes.html" class="nav-link" id="nav-notes">学思见闻</a>
+        <a href="memoirs.html" class="nav-link" id="nav-memoirs">少年回忆</a>
+        <a href="about.html" class="nav-link" id="nav-about">关于我</a>
+        
+        <!-- 主题切换 -->
+        <div class="theme-controls">
+          <button class="theme-btn" data-set-theme="light" title="清新白" id="btn-theme-light">
+            <i class="ri-sun-line"></i>
+          </button>
+          <button class="theme-btn" data-set-theme="warm" title="温暖纸张" id="btn-theme-warm">
+            <i class="ri-book-open-line"></i>
+          </button>
+          <button class="theme-btn" data-set-theme="dark" title="静谧森夜" id="btn-theme-dark">
+            <i class="ri-moon-line"></i>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 主页欢迎区 (Hero Section) -->
+  <section class="hero-section">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="hero-subtitle">Hello & Welcome</span>
+        <h1 class="hero-title">你好，我是江月。<br>欢迎来到我的文字角落。</h1>
+        <p class="hero-desc">我是一名就读于上海交通大学ECE专业的学生。这里记录了我对周遭世界的求知探索与学习笔记，同时也用于整理并安放大学之前关于少年时代的珍贵回忆。</p>
+        <div class="hero-actions">
+          <a href="about.html" class="btn btn-primary" id="hero-btn-about">关于我</a>
+          <a href="notes.html" class="btn btn-secondary" id="hero-btn-notes">学思见闻</a>
+          <a href="memoirs.html" class="btn btn-secondary" id="hero-btn-memoirs">少年回忆</a>
+        </div>
+      </div>
+      <div class="hero-image-wrap reveal">
+        <img src="images/river_moon.png" alt="江月" style="width: 100%; height: auto; display: block; object-fit: cover;">
+      </div>
+    </div>
+  </section>
+
+  <!-- 双板块入口区 -->
+  <section class="sections-grid">
+    <div class="container">
+      <div class="grid-2">
+        <!-- 学思见闻入口 -->
+        <div class="section-card reveal" id="card-notes">
+          <div class="card-top">
+            <div class="card-icon">
+              <i class="ri-edit-line"></i>
+            </div>
+            <h2 class="card-title">学思见闻</h2>
+            <p class="card-desc">这里是我当下的思考阵地。包含课堂的学习笔记、某本新书的读后感悟，以及走走停停间的社会见闻。在成长的路上，思考是跳动的微光。</p>
+          </div>
+          <a href="notes.html" class="card-link" id="link-to-notes">
+            探索学思录 <i class="ri-arrow-right-line"></i>
+          </a>
+        </div>
+
+        <!-- 少年回忆入口 -->
+        <div class="section-card reveal" id="card-memoirs">
+          <div class="card-top">
+            <div class="card-icon">
+              <i class="ri-time-line"></i>
+            </div>
+            <h2 class="card-title">少年回忆</h2>
+            <p class="card-desc">大学之前的时光，像是一场悠长而温存的梦。那些漫长的夏日、中学课桌上的划痕、和伙伴们放学后的晚霞，我都写成了回忆录，留在这里。</p>
+          </div>
+          <a href="memoirs.html" class="card-link" id="link-to-memoirs">
+            拾起旧时光 <i class="ri-arrow-right-line"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 页脚 -->
+  <footer>
+    <div class="container footer-content">
+      <div class="footer-logo">江月's Personal Blog</div>
+      <div class="social-links">
+        <a href="#" class="social-link" title="微信" id="social-wechat"><i class="ri-wechat-line"></i></a>
+        <a href="#" class="social-link" title="知乎" id="social-zhihu"><i class="ri-question-answer-line"></i></a>
+        <a href="#" class="social-link" title="GitHub" id="social-github"><i class="ri-github-line"></i></a>
+        <a href="#" class="social-link" title="邮箱" id="social-mail"><i class="ri-mail-line"></i></a>
+      </div>
+      <p class="copyright">&copy; 2026 江月's Personal Blog. Built with love and nostalgia.</p>
+    </div>
+  </footer>
+
+  <!-- 核心 JS 脚本 -->
+  <script src="js/main.js"></script>
+</body>
+</html>
